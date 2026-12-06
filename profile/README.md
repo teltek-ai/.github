@@ -12,4 +12,4 @@ Practical AI tools for the trades and the service businesses that run on phone c
 
 **In development:** TeleTek, TEKER, Perch Phone, TekTalk and HootTalk.
 
-[teltek.ai](https://teltek.ai) · Panama City Beach, FL · Founded by Jason M. Gregory
+[TelTek.ai](https://teltek.ai) · Panama City Beach, FL · Founded by Jason M. Gregory
